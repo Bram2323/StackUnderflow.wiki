@@ -15,6 +15,7 @@
 # Als we tijd hebben
 - Vraag deleten
 - Vraag editen
+- Laten zien als een vraag geedit is
 - Vraag upvoten/downvoten
 - Vraag kan tags hebben
 - Filteren op tags
