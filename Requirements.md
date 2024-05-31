@@ -3,7 +3,6 @@
 - Account inloggen
 - Vraag aanmaken
 - Vraag beantwoorden
-- Vraag kan codeblock bevatten
 - Antwoord markeren als oplossing
 - Antwoord upvoten/downvoten
 - Lijst met vragen
@@ -13,6 +12,7 @@
 
 
 # Als we tijd hebben
+- Vraag kan codeblock bevatten
 - Vraag deleten
 - Vraag editen
 - Laten zien als een vraag geedit is
