@@ -18,5 +18,7 @@
 - Laten zien als een vraag geedit is
 - Vraag upvoten/downvoten
 - Vraag kan tags hebben
+- Antwoord editen
+- Laten zien als een antwoord geedit is 
 - Filteren op tags
 - Profiel bekijken
