@@ -16,9 +16,10 @@
 - Vraag deleten
 - Vraag editen
 - Laten zien als een vraag geedit is
-- Vraag upvoten/downvoten
-- Vraag kan tags hebben
+- Antwoord deleten
 - Antwoord editen
 - Laten zien als een antwoord geedit is 
+- Vraag upvoten/downvoten
+- Vraag kan tags hebben
 - Filteren op tags
 - Profiel bekijken
