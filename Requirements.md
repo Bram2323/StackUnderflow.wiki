@@ -23,3 +23,4 @@
 - Vraag kan tags hebben
 - Filteren op tags
 - Profiel bekijken
+- Best solution levert punten op
